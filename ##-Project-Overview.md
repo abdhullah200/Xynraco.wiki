@@ -872,7 +872,7 @@ git push origin main
 
 **.env.local** (Development)
 ```env
-DATABASE_URL=mongodb+srv://user:pass@cluster.mongodb.net/xynraco
+DATABASE_URL= DATABASE_URL
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=your_secret_key
 GITHUB_ID=your_github_id
@@ -882,7 +882,7 @@ OLLAMA_API_URL=http://localhost:11434
 
 **.env.production** (Production)
 ```env
-DATABASE_URL=mongodb+srv://user:pass@cluster.mongodb.net/xynraco
+DATABASE_URL= DATABASE_URL
 NEXTAUTH_URL=https://xynraco.com
 NEXTAUTH_SECRET=prod_secret_key
 GITHUB_ID=your_github_id
