@@ -1090,8 +1090,8 @@ LOG_LEVEL=debug
 - ✅ GitHub Integration
 - ✅ Project filtering (All, Starred, Starters)
 - ✅ Recent projects sidebar
-- 🚧 **Themes for Playground** (in progress)
-- 🚧 **File Type Icons** (in progress)
+- ✅ Themes for Playground
+- ✅ File Type Icons
 - 🚧 **AI Chat Fixes** (in progress)
 
 ### Phase 2 (Next)
