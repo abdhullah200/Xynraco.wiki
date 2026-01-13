@@ -108,10 +108,7 @@
 
 ### 🚧 In Progress Features
 
-- **Theme Support in Playground** - Add multiple editor themes (Dark, Light, High Contrast)
 - **AI Chat Panel Fixes** - Minor UI and functionality improvements
-- **File Type Icons** - Display icons for different file types (React, TypeScript, CSS, etc.)
-
 ---
 
 ## Getting Started
