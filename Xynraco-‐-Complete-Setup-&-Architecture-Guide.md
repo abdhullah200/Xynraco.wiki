@@ -1,5 +1,3 @@
-# Xynraco - Complete Setup & Architecture Guide
-
 ## 📋 Table of Contents
 - [Overview](#overview)
 - [Tech Stack](#tech-stack)
