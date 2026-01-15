@@ -4,7 +4,7 @@
 - [Architecture](#architecture)
 - [Prerequisites](#prerequisites)
 - [Environment Setup](#environment-setup)
-- [OAuth Configuration](#oauth-configuration)A
+- [OAuth Configuration](#oauth-configuration)
 - [Database Setup](#database-setup)
 - [AI Integration (Ollama)](#ai-integration-ollama)
 - [Local Development](#local-development)
